@@ -15,7 +15,7 @@ export default function Chapter({
         {title}
       </h2>
 
-      <div className="prose prose-invert max-w-none">
+      <div className="prose max-w-none">
         <ReactMarkdown>
           {content}
         </ReactMarkdown>

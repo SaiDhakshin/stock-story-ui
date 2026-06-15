@@ -27,12 +27,12 @@ axiosInstance.interceptors.request.use(
 
 // Response interceptor
 axiosInstance.interceptors.response.use(
-  (response) => response.data,
+  (response) => response,
   (error: AxiosError) => {
     console.error("API Error:", error);
 
     return Promise.reject(
-      error.response?.data || error.message || "Something went wrong"
+      error.response || error.message || "Something went wrong"
     );
   }
 );

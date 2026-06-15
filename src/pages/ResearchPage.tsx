@@ -8,7 +8,7 @@ export default function ResearchPage(){
 
     return (
         <div>
-            <h1>The Company that  u would like to hear about</h1>
+            <h1>Understand the Company</h1>
 
             <CompanySearchForm onGenerate={generate}/>
 

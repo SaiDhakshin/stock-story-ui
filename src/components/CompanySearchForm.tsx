@@ -17,44 +17,44 @@ export default function CompanySearchForm({ onGenerate }: Props) {
                 Discover a Company Story
                 </h2>
 
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
-
+                <div className="text-4xl font-bold leading-relaxed mb-8">
+                    How was
                 <input
-                    placeholder="Company Name (e.g. Larsen & Toubro)"
+                    placeholder="Company Name"
                     value={company}
                     onChange={(e) => setCompany(e.target.value)}
                     className="
-                    w-full
-                    px-4
-                    py-3
-                    rounded-xl
-                    border
-                    border-stone-300
-                    bg-stone-50
+                    inline-block
+                    w-80 
+                    px-3
+                    py-2
+                    mx-2
+                    border-b-2
+                    border-[#118C4F]
+                    text-[#118C4F]
+                    bg-transparent
                     focus:outline-none
-                    focus:ring-2
-                    focus:ring-stone-400
                     "
                 />
-
+                with ticker
                 <input
                     placeholder="Ticker (e.g. LT.NS)"
                     value={ticker}
                     onChange={(e) => setTicker(e.target.value)}
                     className="
-                    w-full
-                    px-4
-                    py-3
-                    rounded-xl
-                    border
-                    border-stone-300
-                    bg-stone-50
+                    inline-block
+                    w-32
+                    px-3
+                    py-2
+                    mx-2
+                    border-b-2
+                    border-[#118C4F]
+                    text-[#118C4F]
+                    bg-transparent
                     focus:outline-none
-                    focus:ring-2
-                    focus:ring-stone-400
                     "
                 />
-
+                built?
                 </div>
 
                 <button
